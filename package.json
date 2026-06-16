@@ -1,0 +1,16 @@
+{
+    "name": "collaborative-editor-poc",
+    "version": "0.1.0",
+    "description": "Local mock implementation for a real-time collaborative editing architecture",
+    "main": "src/server.js",
+    "scripts": {
+        "start": "node src/server.js"
+    },
+    "dependencies": {
+        "cors": "^2.8.5",
+        "express": "^4.18.4",
+        "socket.io": "^4.8.1",
+        "uuid": "^9.0.0",
+        "winston": "^3.9.0"
+    }
+}
