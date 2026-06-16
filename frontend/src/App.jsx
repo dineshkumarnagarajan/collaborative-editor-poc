@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { io } from 'socket.io-client';
+import RichEditor from './RichEditor';
 
 const SERVER_URL = import.meta.env.VITE_SERVER_URL || 'http://localhost:4000';
 const TENANT_ID = 'tenant-alpha';
@@ -170,11 +171,10 @@ function App() {
                             ))}
                     </div>
 
-                    <textarea
+                    <RichEditor
                         value={docBody}
-                        onChange={(e) => handleBodyChange(e.target.value)}
+                        onChange={(html) => handleBodyChange(html)}
                         placeholder="Start typing to collaborate in real time"
-                        rows={16}
                     />
                 </main>
             </section>
